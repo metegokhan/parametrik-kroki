@@ -1,0 +1,51 @@
+{
+  "format": "kroki-ai-v1",
+  "title": "Örnek sağlık merkezi",
+  "wall": 15,
+  "rooms": [
+    {
+      "name": "Muayene Odası",
+      "x": 0,
+      "y": 0,
+      "w": 400,
+      "h": 350,
+      "items": [
+        {
+          "type": "door",
+          "side": "bottom",
+          "pos": 100,
+          "w": 90
+        },
+        {
+          "type": "window",
+          "side": "top",
+          "pos": 140,
+          "w": 120
+        }
+      ]
+    },
+    {
+      "name": "Müdahale Odası",
+      "x": 415,
+      "y": 0,
+      "w": 350,
+      "h": 350,
+      "items": [
+        {
+          "type": "door",
+          "side": "bottom",
+          "pos": 90,
+          "w": 90
+        }
+      ]
+    },
+    {
+      "name": "Koridor",
+      "kind": "corridor",
+      "x": 0,
+      "y": 365,
+      "w": 765,
+      "h": 180
+    }
+  ]
+}
