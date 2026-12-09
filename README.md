@@ -1,12 +1,18 @@
 # Parametrik Kroki
 
+[![Uygulamayı Başlat](https://img.shields.io/badge/Uygulamayı_Başlat-GitHub_Pages-146b8c?style=for-the-badge)](https://metegokhan.github.io/parametrik-kroki/)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+**[Kroki çizmeye başla — doğrudan tarayıcıda aç](https://metegokhan.github.io/parametrik-kroki/)**
+
 **v0.14** — Kurulum gerektirmeyen, Türkçe, çevrimdışı çalışabilen parametrik kat planı editörü.
 
 Parametrik Kroki, mimari CAD deneyimi gerektirmeden oda ve koridor planları hazırlamak, ölçüleri düzenlemek ve metraj raporları oluşturmak için geliştirilmiştir.
 
 ## Kullanım
 
-1. `index.html` dosyasını indirip güncel bir tarayıcıda (Chrome, Edge veya Chromium) açın.
+1. [Uygulamayı açın](https://metegokhan.github.io/parametrik-kroki/) veya çevrimdışı kullanım için `index.html` dosyasını indirip güncel bir tarayıcıda (Chrome, Edge veya Chromium) açın.
 2. Oda ve koridorları çizin; ölçüleri, kapıları, pencereleri ve diğer öğeleri düzenleyin.
 3. Projeyi `.kroki` olarak kaydedin. Çıktı sekmesinden görünürlüğü ve kâğıt ayarlarını belirleyin.
 
@@ -37,4 +43,6 @@ Bina tabanı modu gerçek brüt bina alanının tüm dış duvar kalınlıkları
 
 Uygulama tek HTML dosyası içerisinde HTML, CSS ve JavaScript kullanır. Sürüm geçmişi için [CHANGELOG.md](CHANGELOG.md) dosyasına bakın.
 
-Lisans henüz belirlenmemiştir.
+## Lisans
+
+MIT lisansı ile yayımlanmıştır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
